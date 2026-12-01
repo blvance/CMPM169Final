@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
@@ -7,6 +8,14 @@ public class BspChunkDungeonGenerator : MonoBehaviour
     [SerializeField] private Tilemap dungeonTilemap = null;
     [SerializeField] private TileBase floorRuleTile = null;
     [SerializeField] private TileBase wallRuleTile = null;
+
+    [Header("Doors")]
+    [SerializeField] private TileBase horizontalDoorTile = null;
+    [SerializeField] private TileBase verticalDoorTile = null;
+    [SerializeField, Min(1)] private int minimumDoorSpacing = 4;
+    [SerializeField, Min(1)] private int maximumDoorGap = 16;
+    [SerializeField, Min(0)] private int cornerClearance = 2;
+    [SerializeField, Range(0f, 1f)] private float wallRunDoorChance = 0.35f;
 
     [Header("Chunks")]
     [SerializeField, Range(1, 4)] private int chunksX = 2;
@@ -32,6 +41,13 @@ public class BspChunkDungeonGenerator : MonoBehaviour
     private bool[,] floorCells;
     private int worldWidth;
     private int worldHeight;
+
+    private sealed class DoorWallRun
+    {
+        public readonly List<Vector2Int> Cells = new List<Vector2Int>();
+        public bool Horizontal;
+        public int FloorSide;
+    }
 
     private void Start()
     {
@@ -60,6 +76,7 @@ public class BspChunkDungeonGenerator : MonoBehaviour
 
         CarveSharedPortals();
         DrawWorld();
+        PlaceDoors();
     }
 
     private bool ValidateSetup()
@@ -93,6 +110,12 @@ public class BspChunkDungeonGenerator : MonoBehaviour
             || portalWidth < 2 || portalWidth > borderRingWidth + corridorWidth)
         {
             Debug.LogError("Room size or portal width settings are invalid.", this);
+            return false;
+        }
+
+        if (minimumDoorSpacing < 1 || maximumDoorGap < minimumDoorSpacing || cornerClearance < 0)
+        {
+            Debug.LogError("Door spacing must be positive, the maximum gap must not be smaller than minimum spacing, and corner clearance cannot be negative.", this);
             return false;
         }
 
@@ -430,6 +453,317 @@ public class BspChunkDungeonGenerator : MonoBehaviour
             UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(gameObject.scene);
         }
 #endif
+    }
+
+    private void PlaceDoors()
+    {
+        if (horizontalDoorTile == null && verticalDoorTile == null)
+        {
+            Debug.LogWarning("No door tiles are assigned. Assign horizontal and vertical door tiles to generate doors.", this);
+            return;
+        }
+
+        List<DoorWallRun> runs = FindDoorWallRuns();
+        System.Random random = new System.Random(HashSeed(worldSeed, chunksX, chunksY, 303));
+        Shuffle(runs, random);
+
+        bool missingHorizontalTile = false;
+        bool missingVerticalTile = false;
+        for (int i = 0; i < runs.Count; i++)
+        {
+            if (runs[i].Horizontal && horizontalDoorTile == null)
+            {
+                missingHorizontalTile = true;
+            }
+            else if (!runs[i].Horizontal && verticalDoorTile == null)
+            {
+                missingVerticalTile = true;
+            }
+        }
+
+        if (missingHorizontalTile || missingVerticalTile)
+        {
+            Debug.LogWarning("Assign a door Tile asset for each wall orientation you want to use.", this);
+        }
+
+        List<Vector2Int> placedDoors = new List<Vector2Int>();
+        for (int i = 0; i < runs.Count; i++)
+        {
+            DoorWallRun run = runs[i];
+            if (GetDoorTile(run) == null || random.NextDouble() >= wallRunDoorChance)
+            {
+                continue;
+            }
+
+            TryPlaceDoorsOnRun(run, placedDoors, random);
+        }
+
+        if (placedDoors.Count == 0)
+        {
+            for (int i = 0; i < runs.Count; i++)
+            {
+                if (GetDoorTile(runs[i]) != null && TryPlaceDoorsOnRun(runs[i], placedDoors, random))
+                {
+                    break;
+                }
+            }
+        }
+
+        for (int i = 0; i < placedDoors.Count; i++)
+        {
+            DoorWallRun run = FindRunForDoor(placedDoors[i], runs);
+            if (run != null)
+            {
+#if UNITY_EDITOR
+                if (!Application.isPlaying && i == 0)
+                {
+                    UnityEditor.Undo.RecordObject(dungeonTilemap, "Place Generated Doors");
+                }
+#endif
+                dungeonTilemap.SetTile(
+                    new Vector3Int(placedDoors[i].x, placedDoors[i].y, 0),
+                    GetDoorTile(run));
+            }
+        }
+
+#if UNITY_EDITOR
+        if (!Application.isPlaying && placedDoors.Count > 0)
+        {
+            UnityEditor.EditorUtility.SetDirty(dungeonTilemap);
+            UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(gameObject.scene);
+        }
+#endif
+    }
+
+    private List<DoorWallRun> FindDoorWallRuns()
+    {
+        List<DoorWallRun> runs = new List<DoorWallRun>();
+        bool[,] visited = new bool[worldWidth, worldHeight];
+
+        for (int x = 0; x < worldWidth; x++)
+        {
+            for (int y = 0; y < worldHeight; y++)
+            {
+                bool horizontal;
+                int floorSide;
+                if (visited[x, y] || !TryGetDoorWallSide(x, y, out horizontal, out floorSide))
+                {
+                    continue;
+                }
+
+                DoorWallRun run = new DoorWallRun();
+                run.Horizontal = horizontal;
+                run.FloorSide = floorSide;
+                run.Cells.Add(new Vector2Int(x, y));
+                visited[x, y] = true;
+                int stepX = horizontal ? 1 : 0;
+                int stepY = horizontal ? 0 : 1;
+                AddRunCells(run, x - stepX, y - stepY, -stepX, -stepY, visited);
+                AddRunCells(run, x + stepX, y + stepY, stepX, stepY, visited);
+                run.Cells.Sort((a, b) => horizontal
+                    ? a.x.CompareTo(b.x)
+                    : a.y.CompareTo(b.y));
+                runs.Add(run);
+            }
+        }
+
+        return runs;
+    }
+
+    private void AddRunCells(
+        DoorWallRun run,
+        int startX,
+        int startY,
+        int stepX,
+        int stepY,
+        bool[,] visited)
+    {
+        int x = startX;
+        int y = startY;
+
+        while (IsInsideWorld(x, y) && !visited[x, y])
+        {
+            bool horizontal;
+            int floorSide;
+            if (!TryGetDoorWallSide(x, y, out horizontal, out floorSide)
+                || horizontal != run.Horizontal
+                || floorSide != run.FloorSide)
+            {
+                break;
+            }
+
+            visited[x, y] = true;
+            run.Cells.Add(new Vector2Int(x, y));
+            x += stepX;
+            y += stepY;
+        }
+    }
+
+    private bool TryGetDoorWallSide(int x, int y, out bool horizontal, out int floorSide)
+    {
+        horizontal = false;
+        floorSide = 0;
+        if (floorCells[x, y]
+            || dungeonTilemap.GetTile(new Vector3Int(x, y, 0)) != wallRuleTile)
+        {
+            return false;
+        }
+
+        bool north = IsFloorCell(x, y + 1);
+        bool south = IsFloorCell(x, y - 1);
+        bool east = IsFloorCell(x + 1, y);
+        bool west = IsFloorCell(x - 1, y);
+        int adjacentFloorCount = (north ? 1 : 0) + (south ? 1 : 0)
+            + (east ? 1 : 0) + (west ? 1 : 0);
+
+        if (adjacentFloorCount != 1)
+        {
+            return false;
+        }
+
+        if (north || south)
+        {
+            horizontal = true;
+            floorSide = north ? 1 : -1;
+        }
+        else
+        {
+            floorSide = east ? 1 : -1;
+        }
+
+        return true;
+    }
+
+    private bool IsFloorCell(int x, int y)
+    {
+        return IsInsideWorld(x, y) && floorCells[x, y];
+    }
+
+    private bool TryPlaceDoorsOnRun(
+        DoorWallRun run,
+        List<Vector2Int> placedDoors,
+        System.Random random)
+    {
+        int firstUsable = cornerClearance;
+        int usableCount = run.Cells.Count - cornerClearance * 2;
+        if (usableCount <= 0)
+        {
+            return false;
+        }
+
+        List<Vector2Int> runDoors = new List<Vector2Int>();
+        int lastIndex = usableCount - 1;
+        int firstDoorMax = Mathf.Min(maximumDoorGap, lastIndex);
+        List<int> firstChoices = new List<int>();
+        for (int i = 0; i <= firstDoorMax; i++)
+        {
+            firstChoices.Add(i);
+        }
+        Shuffle(firstChoices, random);
+
+        int currentIndex = -1;
+        for (int i = 0; i < firstChoices.Count; i++)
+        {
+            Vector2Int candidate = run.Cells[firstUsable + firstChoices[i]];
+            if (IsFarEnoughFromDoors(candidate, placedDoors, runDoors))
+            {
+                currentIndex = firstChoices[i];
+                runDoors.Add(candidate);
+                break;
+            }
+        }
+
+        if (currentIndex < 0)
+        {
+            return false;
+        }
+
+        while (lastIndex - currentIndex > maximumDoorGap)
+        {
+            int firstNext = currentIndex + minimumDoorSpacing;
+            int lastNext = Mathf.Min(currentIndex + maximumDoorGap, lastIndex);
+            List<int> nextChoices = new List<int>();
+            for (int i = firstNext; i <= lastNext; i++)
+            {
+                nextChoices.Add(i);
+            }
+            Shuffle(nextChoices, random);
+
+            bool foundNextDoor = false;
+            for (int i = 0; i < nextChoices.Count; i++)
+            {
+                Vector2Int candidate = run.Cells[firstUsable + nextChoices[i]];
+                if (IsFarEnoughFromDoors(candidate, placedDoors, runDoors))
+                {
+                    currentIndex = nextChoices[i];
+                    runDoors.Add(candidate);
+                    foundNextDoor = true;
+                    break;
+                }
+            }
+
+            if (!foundNextDoor)
+            {
+                return false;
+            }
+        }
+
+        placedDoors.AddRange(runDoors);
+        return true;
+    }
+
+    private bool IsFarEnoughFromDoors(
+        Vector2Int candidate,
+        List<Vector2Int> placedDoors,
+        List<Vector2Int> runDoors)
+    {
+        int minimumDistanceSquared = minimumDoorSpacing * minimumDoorSpacing;
+        for (int i = 0; i < placedDoors.Count; i++)
+        {
+            if ((candidate - placedDoors[i]).sqrMagnitude < minimumDistanceSquared)
+            {
+                return false;
+            }
+        }
+
+        for (int i = 0; i < runDoors.Count; i++)
+        {
+            if ((candidate - runDoors[i]).sqrMagnitude < minimumDistanceSquared)
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    private TileBase GetDoorTile(DoorWallRun run)
+    {
+        return run.Horizontal ? horizontalDoorTile : verticalDoorTile;
+    }
+
+    private static void Shuffle<T>(List<T> items, System.Random random)
+    {
+        for (int i = items.Count - 1; i > 0; i--)
+        {
+            int swapIndex = random.Next(i + 1);
+            T item = items[i];
+            items[i] = items[swapIndex];
+            items[swapIndex] = item;
+        }
+    }
+
+    private static DoorWallRun FindRunForDoor(Vector2Int doorPosition, List<DoorWallRun> runs)
+    {
+        for (int i = 0; i < runs.Count; i++)
+        {
+            if (runs[i].Cells.Contains(doorPosition))
+            {
+                return runs[i];
+            }
+        }
+
+        return null;
     }
 
     private void SetChunkFloor(int originX, int originY, int localX, int localY)
