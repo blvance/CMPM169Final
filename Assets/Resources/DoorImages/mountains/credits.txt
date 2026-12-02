@@ -1,0 +1,4 @@
+﻿File	Commons description page	Creator	License	License URL	Attribution
+File:Himalayas.jpg	https://commons.wikimedia.org/wiki/File:Himalayas.jpg	NASA	Public domain		http://www.nasa.gov/multimedia/imagegallery/image_feature_152.html Original unprocessed image: http://eol.jsc.nasa.gov/scripts/sseop/photo.pl?mission=ISS008&roll=E&frame=13304
+File:Himalayas, Ama Dablam, Nepal.jpg	https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg	Vyacheslav Argenberg	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	© Vyacheslav Argenberg
+File:Everest, Himalayas.jpg	https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg	Vyacheslav Argenberg	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	© Vyacheslav Argenberg

@@ -1953,8 +1953,12 @@ MonoBehaviour:
   dungeonTilemap: {fileID: 17131036}
   floorRuleTile: {fileID: 11400000, guid: 19597727a057dd944bc8f367a8d1d88c, type: 2}
   wallRuleTile: {fileID: 11400000, guid: ba82b8d137da65d4088fe2dd59e67fd1, type: 2}
-  horizontalDoorTile: {fileID: 11400000, guid: 771d3b882ebe30f42bef31a99046c6b8, type: 2}
-  verticalDoorTile: {fileID: 11400000, guid: 771d3b882ebe30f42bef31a99046c6b8, type: 2}
+  player: {fileID: 1428029177}
+  spawnRoomWidth: 10
+  spawnRoomHeight: 8
+  horizontalDoorTile: {fileID: 11400000, guid: 47392ad92b0e36245a65b6ac1ff133e6, type: 2}
+  verticalDoorTile: {fileID: 11400000, guid: d2d772b37f4e43540875c19e87617076, type: 2}
+  doorRotationDegrees: 180
   minimumDoorSpacing: 4
   maximumDoorGap: 16
   cornerClearance: 2
@@ -2261,6 +2265,7 @@ GameObject:
   - component: {fileID: 1438589019}
   - component: {fileID: 1438589021}
   - component: {fileID: 1438589020}
+  - component: {fileID: 1438589022}
   m_Layer: 0
   m_Name: Square
   m_TagString: Untagged
@@ -2388,6 +2393,24 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1438589022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438589018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89d2170dd6604cae9247c45eb2a00002, type: 3}
+  m_Name: ''
+  m_EditorClassIdentifier: Assembly-CSharp::ClickableDoor
+  previewPanel: {fileID: 0}
+  previewSprite: {fileID: 0}
+  doorLabel: Door
+  previewDescription: A view of what lies beyond this door.
+  imageCategory:
+  inputCamera: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
