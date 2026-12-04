@@ -1,0 +1,5005 @@
+fileFormatVersion: 2
+guid: c30b35ded3a100d47a2bf9b8eb05d429
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3629139122153507889
+    second: 16x16 All Animations-Sheet_0
+  - first:
+      213: 8059816464598550976
+    second: 16x16 All Animations-Sheet_1
+  - first:
+      213: -3168272251382928697
+    second: 16x16 All Animations-Sheet_2
+  - first:
+      213: 1588099510122775681
+    second: 16x16 All Animations-Sheet_3
+  - first:
+      213: -2676778406866439440
+    second: 16x16 All Animations-Sheet_4
+  - first:
+      213: 9062408597015634839
+    second: 16x16 All Animations-Sheet_5
+  - first:
+      213: -5291966381971771757
+    second: 16x16 All Animations-Sheet_6
+  - first:
+      213: 2380232681504073371
+    second: 16x16 All Animations-Sheet_7
+  - first:
+      213: -5737614110928369765
+    second: 16x16 All Animations-Sheet_8
+  - first:
+      213: -8536216208630058278
+    second: 16x16 All Animations-Sheet_9
+  - first:
+      213: 4685876222131313678
+    second: 16x16 All Animations-Sheet_10
+  - first:
+      213: 4478412164304930852
+    second: 16x16 All Animations-Sheet_11
+  - first:
+      213: 2419818284203195315
+    second: 16x16 All Animations-Sheet_12
+  - first:
+      213: -1900419700509799673
+    second: 16x16 All Animations-Sheet_13
+  - first:
+      213: -1255177031649795697
+    second: 16x16 All Animations-Sheet_14
+  - first:
+      213: 1376590890033260474
+    second: 16x16 All Animations-Sheet_15
+  - first:
+      213: -8310417815864041659
+    second: 16x16 All Animations-Sheet_16
+  - first:
+      213: -962152062287470982
+    second: 16x16 All Animations-Sheet_17
+  - first:
+      213: 6530412869267940549
+    second: 16x16 All Animations-Sheet_18
+  - first:
+      213: 4720480626489972021
+    second: 16x16 All Animations-Sheet_19
+  - first:
+      213: -6468208960940725754
+    second: 16x16 All Animations-Sheet_20
+  - first:
+      213: -8025509072574827375
+    second: 16x16 All Animations-Sheet_21
+  - first:
+      213: -3998846043902401056
+    second: 16x16 All Animations-Sheet_22
+  - first:
+      213: -5955238575308607813
+    second: 16x16 All Animations-Sheet_23
+  - first:
+      213: 317893220422819805
+    second: 16x16 All Animations-Sheet_24
+  - first:
+      213: -5804878984097409347
+    second: 16x16 All Animations-Sheet_25
+  - first:
+      213: -2626428637774837197
+    second: 16x16 All Animations-Sheet_26
+  - first:
+      213: 6447483817474836785
+    second: 16x16 All Animations-Sheet_27
+  - first:
+      213: -5300683170267117078
+    second: 16x16 All Animations-Sheet_28
+  - first:
+      213: 5559715641582320810
+    second: 16x16 All Animations-Sheet_29
+  - first:
+      213: -535009332331535520
+    second: 16x16 All Animations-Sheet_30
+  - first:
+      213: 6657119537035575471
+    second: 16x16 All Animations-Sheet_31
+  - first:
+      213: -5379992933823157498
+    second: 16x16 All Animations-Sheet_32
+  - first:
+      213: -5012585316479915822
+    second: 16x16 All Animations-Sheet_33
+  - first:
+      213: 2066159920571892101
+    second: 16x16 All Animations-Sheet_34
+  - first:
+      213: -1856637272399550105
+    second: 16x16 All Animations-Sheet_35
+  - first:
+      213: -8536062534507440253
+    second: 16x16 All Animations-Sheet_36
+  - first:
+      213: -4805998183419131406
+    second: 16x16 All Animations-Sheet_37
+  - first:
+      213: 2548234306251653153
+    second: 16x16 All Animations-Sheet_38
+  - first:
+      213: -3212205753403108798
+    second: 16x16 All Animations-Sheet_39
+  - first:
+      213: -2655750079117244452
+    second: 16x16 All Animations-Sheet_40
+  - first:
+      213: -8615522663533099648
+    second: 16x16 All Animations-Sheet_41
+  - first:
+      213: -8154140046808683197
+    second: 16x16 All Animations-Sheet_42
+  - first:
+      213: -6546795997191116780
+    second: 16x16 All Animations-Sheet_43
+  - first:
+      213: -6733373202651418807
+    second: 16x16 All Animations-Sheet_44
+  - first:
+      213: 8881381996587519095
+    second: 16x16 All Animations-Sheet_45
+  - first:
+      213: -7390226691149582591
+    second: 16x16 All Animations-Sheet_46
+  - first:
+      213: 363974286648118004
+    second: 16x16 All Animations-Sheet_47
+  - first:
+      213: 7026789321282747607
+    second: 16x16 All Animations-Sheet_48
+  - first:
+      213: 716330416117393302
+    second: 16x16 All Animations-Sheet_49
+  - first:
+      213: -5289939817003285338
+    second: 16x16 All Animations-Sheet_50
+  - first:
+      213: -8732935983159885482
+    second: 16x16 All Animations-Sheet_51
+  - first:
+      213: -5804255290143804820
+    second: 16x16 All Animations-Sheet_52
+  - first:
+      213: -2023556687258952740
+    second: 16x16 All Animations-Sheet_53
+  - first:
+      213: -3704247006256061117
+    second: 16x16 All Animations-Sheet_54
+  - first:
+      213: -8056650686761599969
+    second: 16x16 All Animations-Sheet_55
+  - first:
+      213: 2267420758596119146
+    second: 16x16 All Animations-Sheet_56
+  - first:
+      213: 9175513132977211063
+    second: 16x16 All Animations-Sheet_57
+  - first:
+      213: -7409345824264510022
+    second: 16x16 All Animations-Sheet_58
+  - first:
+      213: -1378862588876929816
+    second: 16x16 All Animations-Sheet_59
+  - first:
+      213: -3738870350887208698
+    second: 16x16 All Animations-Sheet_60
+  - first:
+      213: 536948406153482924
+    second: 16x16 All Animations-Sheet_61
+  - first:
+      213: -3054303972670198568
+    second: 16x16 All Animations-Sheet_62
+  - first:
+      213: 4238899693167124403
+    second: 16x16 All Animations-Sheet_63
+  - first:
+      213: -5389604877462365408
+    second: 16x16 All Animations-Sheet_64
+  - first:
+      213: 4972638132960613704
+    second: 16x16 All Animations-Sheet_65
+  - first:
+      213: -5707681796936816910
+    second: 16x16 All Animations-Sheet_66
+  - first:
+      213: 6461407441383858781
+    second: 16x16 All Animations-Sheet_67
+  - first:
+      213: 1832552261984594551
+    second: 16x16 All Animations-Sheet_68
+  - first:
+      213: 2241343832103758887
+    second: 16x16 All Animations-Sheet_69
+  - first:
+      213: -9061417002021719840
+    second: 16x16 All Animations-Sheet_70
+  - first:
+      213: 1590292978155908471
+    second: 16x16 All Animations-Sheet_71
+  - first:
+      213: 3827623205421966301
+    second: 16x16 All Animations-Sheet_72
+  - first:
+      213: 7089174758469460115
+    second: 16x16 All Animations-Sheet_73
+  - first:
+      213: -1107305897921473516
+    second: 16x16 All Animations-Sheet_74
+  - first:
+      213: -9178086802840260900
+    second: 16x16 All Animations-Sheet_75
+  - first:
+      213: 2628042710274539847
+    second: 16x16 All Animations-Sheet_76
+  - first:
+      213: 6152472880004986969
+    second: 16x16 All Animations-Sheet_77
+  - first:
+      213: -5053647907496554350
+    second: 16x16 All Animations-Sheet_78
+  - first:
+      213: -43398726103654556
+    second: 16x16 All Animations-Sheet_79
+  - first:
+      213: 943265046107159576
+    second: 16x16 All Animations-Sheet_80
+  - first:
+      213: 9212230641015392348
+    second: 16x16 All Animations-Sheet_81
+  - first:
+      213: -7010338920120337321
+    second: 16x16 All Animations-Sheet_82
+  - first:
+      213: 648179094221636248
+    second: 16x16 All Animations-Sheet_83
+  - first:
+      213: -7023179032451850095
+    second: 16x16 All Animations-Sheet_84
+  - first:
+      213: -5213639337079323423
+    second: 16x16 All Animations-Sheet_85
+  - first:
+      213: 8835607744005247414
+    second: 16x16 All Animations-Sheet_86
+  - first:
+      213: -3083772855905149760
+    second: 16x16 All Animations-Sheet_87
+  - first:
+      213: -4097018531878997804
+    second: 16x16 All Animations-Sheet_88
+  - first:
+      213: -3715701720185303873
+    second: 16x16 All Animations-Sheet_89
+  - first:
+      213: -8277142162205128037
+    second: 16x16 All Animations-Sheet_90
+  - first:
+      213: 8775239485978757926
+    second: 16x16 All Animations-Sheet_91
+  - first:
+      213: -6835400486119355840
+    second: 16x16 All Animations-Sheet_92
+  - first:
+      213: -7089775877739041882
+    second: 16x16 All Animations-Sheet_93
+  - first:
+      213: -3295068325775587376
+    second: 16x16 All Animations-Sheet_94
+  - first:
+      213: 8527576446893729173
+    second: 16x16 All Animations-Sheet_95
+  - first:
+      213: 6066063460962239500
+    second: 16x16 All Animations-Sheet_96
+  - first:
+      213: -1783917994654090269
+    second: 16x16 All Animations-Sheet_97
+  - first:
+      213: 6100100512554667547
+    second: 16x16 All Animations-Sheet_98
+  - first:
+      213: -548627927402251530
+    second: 16x16 All Animations-Sheet_99
+  - first:
+      213: -1590706096038897438
+    second: 16x16 All Animations-Sheet_100
+  - first:
+      213: -1744749753357716248
+    second: 16x16 All Animations-Sheet_101
+  - first:
+      213: 6549003439764956694
+    second: 16x16 All Animations-Sheet_102
+  - first:
+      213: -300739197090077887
+    second: 16x16 All Animations-Sheet_103
+  - first:
+      213: -8185692887349229348
+    second: 16x16 All Animations-Sheet_104
+  - first:
+      213: 3817050901156103426
+    second: 16x16 All Animations-Sheet_105
+  - first:
+      213: -2298054143245132286
+    second: 16x16 All Animations-Sheet_106
+  - first:
+      213: -4908517235698703627
+    second: 16x16 All Animations-Sheet_107
+  - first:
+      213: -2654461893915509998
+    second: 16x16 All Animations-Sheet_108
+  - first:
+      213: -5285255446323921924
+    second: 16x16 All Animations-Sheet_109
+  - first:
+      213: -6362407457988144659
+    second: 16x16 All Animations-Sheet_110
+  - first:
+      213: -8738986051095595851
+    second: 16x16 All Animations-Sheet_111
+  - first:
+      213: -5301376435466445891
+    second: 16x16 All Animations-Sheet_112
+  - first:
+      213: 4442647340605131894
+    second: 16x16 All Animations-Sheet_113
+  - first:
+      213: -3678510671154863550
+    second: 16x16 All Animations-Sheet_114
+  - first:
+      213: 7705964698967603473
+    second: 16x16 All Animations-Sheet_115
+  - first:
+      213: 664489114636788974
+    second: 16x16 All Animations-Sheet_116
+  - first:
+      213: 5233319412696201581
+    second: 16x16 All Animations-Sheet_117
+  - first:
+      213: -1491806564630818567
+    second: 16x16 All Animations-Sheet_118
+  - first:
+      213: -4226229076020725349
+    second: 16x16 All Animations-Sheet_119
+  - first:
+      213: 6145610337976164707
+    second: 16x16 All Animations-Sheet_120
+  - first:
+      213: 2014060377837350490
+    second: 16x16 All Animations-Sheet_121
+  - first:
+      213: -8138182203578506903
+    second: 16x16 All Animations-Sheet_122
+  - first:
+      213: 6817968949621101912
+    second: 16x16 All Animations-Sheet_123
+  - first:
+      213: -5401234730266913814
+    second: 16x16 All Animations-Sheet_124
+  - first:
+      213: -7269019661817457809
+    second: 16x16 All Animations-Sheet_125
+  - first:
+      213: 4381714866694226996
+    second: 16x16 All Animations-Sheet_126
+  - first:
+      213: -8776051744318250147
+    second: 16x16 All Animations-Sheet_127
+  - first:
+      213: -868381550577056867
+    second: 16x16 All Animations-Sheet_128
+  - first:
+      213: -3854745081641836697
+    second: 16x16 All Animations-Sheet_129
+  - first:
+      213: 649382827570666645
+    second: 16x16 All Animations-Sheet_130
+  - first:
+      213: 5759804235363933175
+    second: 16x16 All Animations-Sheet_131
+  - first:
+      213: -2811500859213063130
+    second: 16x16 All Animations-Sheet_132
+  - first:
+      213: -7892491170629513329
+    second: 16x16 All Animations-Sheet_133
+  - first:
+      213: 5041303852410647851
+    second: 16x16 All Animations-Sheet_134
+  - first:
+      213: 953323544359834529
+    second: 16x16 All Animations-Sheet_135
+  - first:
+      213: -382355382446912768
+    second: 16x16 All Animations-Sheet_136
+  - first:
+      213: -1281182350140865888
+    second: 16x16 All Animations-Sheet_137
+  - first:
+      213: -1389396531435300217
+    second: 16x16 All Animations-Sheet_138
+  - first:
+      213: 5090353825867465886
+    second: 16x16 All Animations-Sheet_139
+  - first:
+      213: -4879721241172406422
+    second: 16x16 All Animations-Sheet_140
+  - first:
+      213: -6507849020364055403
+    second: 16x16 All Animations-Sheet_141
+  - first:
+      213: 4880809138620525060
+    second: 16x16 All Animations-Sheet_142
+  - first:
+      213: 7147001539704454420
+    second: 16x16 All Animations-Sheet_143
+  - first:
+      213: 1159901611475840174
+    second: 16x16 All Animations-Sheet_144
+  - first:
+      213: 6984950704511126250
+    second: 16x16 All Animations-Sheet_145
+  - first:
+      213: 5682763448882876495
+    second: 16x16 All Animations-Sheet_146
+  - first:
+      213: -2205094638988382076
+    second: 16x16 All Animations-Sheet_147
+  - first:
+      213: 3111206957641762714
+    second: 16x16 All Animations-Sheet_148
+  - first:
+      213: -6549749337670872701
+    second: 16x16 All Animations-Sheet_149
+  - first:
+      213: -8090082001422552759
+    second: 16x16 All Animations-Sheet_150
+  - first:
+      213: -6570627133454051545
+    second: 16x16 All Animations-Sheet_151
+  - first:
+      213: 2578345025294309107
+    second: 16x16 All Animations-Sheet_152
+  - first:
+      213: -5729538309287587071
+    second: 16x16 All Animations-Sheet_153
+  - first:
+      213: -3352250750714755327
+    second: 16x16 All Animations-Sheet_154
+  - first:
+      213: -8002188642861679275
+    second: 16x16 All Animations-Sheet_155
+  - first:
+      213: -3674136078781795247
+    second: 16x16 All Animations-Sheet_156
+  - first:
+      213: -2827948910500892490
+    second: 16x16 All Animations-Sheet_157
+  - first:
+      213: 8719942710901599715
+    second: 16x16 All Animations-Sheet_158
+  - first:
+      213: 469890012917460174
+    second: 16x16 All Animations-Sheet_159
+  - first:
+      213: -3270874356783277691
+    second: 16x16 All Animations-Sheet_160
+  - first:
+      213: 6732843910135589881
+    second: 16x16 All Animations-Sheet_161
+  - first:
+      213: -4754702899336075527
+    second: 16x16 All Animations-Sheet_162
+  - first:
+      213: 1782105541657685287
+    second: 16x16 All Animations-Sheet_163
+  - first:
+      213: -2288954935120276151
+    second: 16x16 All Animations-Sheet_164
+  - first:
+      213: -95672403165220910
+    second: 16x16 All Animations-Sheet_165
+  - first:
+      213: -8263397760041419366
+    second: 16x16 All Animations-Sheet_166
+  - first:
+      213: 8331372473180176427
+    second: 16x16 All Animations-Sheet_167
+  - first:
+      213: -5140029716675053001
+    second: 16x16 All Animations-Sheet_168
+  - first:
+      213: -1522546348822083555
+    second: 16x16 All Animations-Sheet_169
+  - first:
+      213: -2834883210508491383
+    second: 16x16 All Animations-Sheet_170
+  - first:
+      213: 1030785996744643441
+    second: 16x16 All Animations-Sheet_171
+  - first:
+      213: 6730807345883610322
+    second: 16x16 All Animations-Sheet_172
+  - first:
+      213: 1938529095799500701
+    second: 16x16 All Animations-Sheet_173
+  - first:
+      213: -502268686569277017
+    second: 16x16 All Animations-Sheet_174
+  - first:
+      213: -297423994550851543
+    second: 16x16 All Animations-Sheet_175
+  - first:
+      213: -8060271811285980705
+    second: 16x16 All Animations-Sheet_176
+  - first:
+      213: -6358385948155200619
+    second: 16x16 All Animations-Sheet_177
+  - first:
+      213: 2075763206522085125
+    second: 16x16 All Animations-Sheet_178
+  - first:
+      213: -3060843700941336412
+    second: 16x16 All Animations-Sheet_179
+  - first:
+      213: 1764142103258339648
+    second: 16x16 All Animations-Sheet_180
+  - first:
+      213: 3117384189349833195
+    second: 16x16 All Animations-Sheet_181
+  - first:
+      213: 4815052526112052738
+    second: 16x16 All Animations-Sheet_182
+  - first:
+      213: -953394368889803995
+    second: 16x16 All Animations-Sheet_183
+  - first:
+      213: -10815033871622757
+    second: 16x16 All Animations-Sheet_184
+  - first:
+      213: -3314613734875295277
+    second: 16x16 All Animations-Sheet_185
+  - first:
+      213: 7790404084411574434
+    second: 16x16 All Animations-Sheet_186
+  - first:
+      213: 6932713424283537653
+    second: 16x16 All Animations-Sheet_187
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1679
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cce68bdca4d5230800000000000000
+      internalID: 3629139122153507889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1680
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9cd3f2f583adf60800000000000000
+      internalID: 8059816464598550976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1680
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cae7907c290804d0800000000000000
+      internalID: -3168272251382928697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1680
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18407d027101a0610800000000000000
+      internalID: 1588099510122775681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1680
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f23a4c983c2adad0800000000000000
+      internalID: -2676778406866439440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1680
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7932092ba9424cd70800000000000000
+      internalID: 9062408597015634839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1680
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e63471d982f86b0800000000000000
+      internalID: -5291966381971771757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1631
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9663d74309480120800000000000000
+      internalID: 2380232681504073371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1632
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9788d38d56ef50b0800000000000000
+      internalID: -5737614110928369765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1632
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad27ca6c594498980800000000000000
+      internalID: -8536216208630058278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1632
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c1691e893970140800000000000000
+      internalID: 4685876222131313678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1633
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4280f23c224862e30800000000000000
+      internalID: 4478412164304930852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1632
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3de2a8ebe49120800000000000000
+      internalID: 2419818284203195315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1632
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b85fae95a50a5e0800000000000000
+      internalID: -1900419700509799673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1583
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e842d327b49ee0800000000000000
+      internalID: -1255177031649795697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1584
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7a879fe12aa1310800000000000000
+      internalID: 1376590890033260474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1584
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f9856e6077bac80800000000000000
+      internalID: -8310417815864041659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1584
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e127b0ccfb5a2f0800000000000000
+      internalID: -962152062287470982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1583
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4ea5da7efa0aa50800000000000000
+      internalID: 6530412869267940549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1584
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5355c0f9e14828140800000000000000
+      internalID: 4720480626489972021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1584
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a2126583e4c36a0800000000000000
+      internalID: -6468208960940725754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1535
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194b08bf40aaf9090800000000000000
+      internalID: -8025509072574827375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1536
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5a8b9b5be3188c0800000000000000
+      internalID: -3998846043902401056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1536
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbee606611eba5da0800000000000000
+      internalID: -5955238575308607813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1536
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf9ecf1332696400800000000000000
+      internalID: 317893220422819805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1537
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db65ebcc15de07fa0800000000000000
+      internalID: -5804878984097409347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1536
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a8481c11d0d8bd0800000000000000
+      internalID: -2626428637774837197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1536
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139caab2f501a7950800000000000000
+      internalID: 6447483817474836785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1487
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae94659adb03076b0800000000000000
+      internalID: -5300683170267117078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1488
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac72bc5be3182d40800000000000000
+      internalID: 5559715641582320810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1488
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0632cdac8d34398f0800000000000000
+      internalID: -535009332331535520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1488
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa08150b2f6d26c50800000000000000
+      internalID: 6657119537035575471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1488
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60beb5d5eec6655b0800000000000000
+      internalID: -5379992933823157498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1488
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d820e46638bf6ab0800000000000000
+      internalID: -5012585316479915822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1488
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58146d230897cac10800000000000000
+      internalID: 2066159920571892101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1439
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769efd5dc36eb36e0800000000000000
+      internalID: -1856637272399550105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1439
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387d922d950d98980800000000000000
+      internalID: -8536062534507440253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1439
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9412e8d1aad4db0800000000000000
+      internalID: -4805998183419131406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1439
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1200894b9952d5320800000000000000
+      internalID: 2548234306251653153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1439
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24211f2e2e3fb63d0800000000000000
+      internalID: -3212205753403108798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1439
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd74002bf51e42bd0800000000000000
+      internalID: -2655750079117244452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1439
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08548c5d8c38f6880800000000000000
+      internalID: -8615522663533099648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1439
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d6e2574dca6de80800000000000000
+      internalID: -8154140046808683197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1391
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418697a1abb1525a0800000000000000
+      internalID: -6546795997191116780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1391
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fe3d34fb04e82a0800000000000000
+      internalID: -6733373202651418807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1391
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c062dced1014b70800000000000000
+      internalID: 8881381996587519095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1391
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f2b60caf3a07990800000000000000
+      internalID: -7390226691149582591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1343
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa890f6fa81d0500800000000000000
+      internalID: 363974286648118004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1343
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcf09e78ab248160800000000000000
+      internalID: 7026789321282747607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1343
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6972c7ad7bae0f900800000000000000
+      internalID: 716330416117393302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1343
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4035483cb5696b0800000000000000
+      internalID: -5289939817003285338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1295
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651478d0ef06ec680800000000000000
+      internalID: -8732935983159885482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1295
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62fb4dd094237fa0800000000000000
+      internalID: -5804255290143804820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1295
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb50190ae1eae3e0800000000000000
+      internalID: -2023556687258952740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1295
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345adc749fed79cc0800000000000000
+      internalID: -3704247006256061117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1247
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cfa28e2e6013090800000000000000
+      internalID: -8056650686761599969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1247
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ae778aa2f777f10800000000000000
+      internalID: 2267420758596119146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1247
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6c90b9498f55f70800000000000000
+      internalID: 9175513132977211063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1247
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5a0beaa37bc2990800000000000000
+      internalID: -7409345824264510022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1199
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e44aebe7cb4ddce0800000000000000
+      internalID: -1378862588876929816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1199
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609b02aa93ddc1cc0800000000000000
+      internalID: -3738870350887208698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1199
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca29d730bbf937700800000000000000
+      internalID: 536948406153482924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1199
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcade028beec95d0800000000000000
+      internalID: -3054303972670198568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1151
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf1db1ffc893da30800000000000000
+      internalID: 4238899693167124403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1151
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b94275be64435b0800000000000000
+      internalID: -5389604877462365408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1151
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845dda7290c520540800000000000000
+      internalID: 4972638132960613704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1151
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f62e9275ad3ac0b0800000000000000
+      internalID: -5707681796936816910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1103
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5220cc75d78ba950800000000000000
+      internalID: 6461407441383858781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1103
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a2eefa2988e6910800000000000000
+      internalID: 1832552261984594551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1103
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cae04175ada1f10800000000000000
+      internalID: 2241343832103758887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1103
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e07fc00f316f3280800000000000000
+      internalID: -9061417002021719840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1055
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77de7c3b90bd11610800000000000000
+      internalID: 1590292978155908471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1055
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3e73596037e1530800000000000000
+      internalID: 3827623205421966301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1055
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390ec3df1eec16260800000000000000
+      internalID: 7089174758469460115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1055
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41412b0172f02a0f0800000000000000
+      internalID: -1107305897921473516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1007
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde610f2ea2e0a080800000000000000
+      internalID: -9178086802840260900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1008
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7410878cbeea87420800000000000000
+      internalID: 2628042710274539847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1007
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958fbe6bc79f16550800000000000000
+      internalID: 6152472880004986969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1008
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29095c5e006ddd9b0800000000000000
+      internalID: -5053647907496554350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 959
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f13eaa611d56ff0800000000000000
+      internalID: -43398726103654556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 959
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c7242df86271d00800000000000000
+      internalID: 943265046107159576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 959
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5801b2a5fa68df70800000000000000
+      internalID: 9212230641015392348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 959
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cb12ff4e546be90800000000000000
+      internalID: -7010338920120337321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 911
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8924ae5b37bcef800800000000000000
+      internalID: 648179094221636248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 913
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1906cb061e7a88e90800000000000000
+      internalID: -7023179032451850095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 912
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4426e55ae65a7b0800000000000000
+      internalID: -5213639337079323423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 911
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b19f1c1e626e9a70800000000000000
+      internalID: 8835607744005247414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 913
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc18c31dec3435d0800000000000000
+      internalID: -3083772855905149760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 912
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0f8292a577427c0800000000000000
+      internalID: -4097018531878997804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 863
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc0c0dd8fc2f6cc0800000000000000
+      internalID: -3715701720185303873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 865
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9aca52ce0fa12d80800000000000000
+      internalID: -8277142162205128037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 864
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bcebcb1d9e7c970800000000000000
+      internalID: 8775239485978757926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 863
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ac25f2977c321a0800000000000000
+      internalID: -6835400486119355840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_93
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 865
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab2b36076e0c9d90800000000000000
+      internalID: -7089775877739041882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_94
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 865
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d74183d0d09542d0800000000000000
+      internalID: -3295068325775587376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_95
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 815
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595a610f899085670800000000000000
+      internalID: 8527576446893729173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_96
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 817
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0481af049cfe2450800000000000000
+      internalID: 6066063460962239500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_97
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 816
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb373419004e37e0800000000000000
+      internalID: -1783917994654090269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_98
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 815
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ecff0b819e7a450800000000000000
+      internalID: 6100100512554667547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_99
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 817
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa74598ec1e268f0800000000000000
+      internalID: -548627927402251530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_100
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 816
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e89d8bcb3dace9e0800000000000000
+      internalID: -1590706096038897438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_101
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 767
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4b929e75769c7e0800000000000000
+      internalID: -1744749753357716248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_102
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 770
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616600c2eebb2ea50800000000000000
+      internalID: 6549003439764956694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_103
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 769
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e86b2b4f83dbf0800000000000000
+      internalID: -300739197090077887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_104
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 767
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd88b1940b3966e80800000000000000
+      internalID: -8185692887349229348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_105
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 769
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2058efc2293e8f430800000000000000
+      internalID: 3817050901156103426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_106
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 769
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e524daeebab10e0800000000000000
+      internalID: -2298054143245132286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_107
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 719
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2eb40a49171ebb0800000000000000
+      internalID: -4908517235698703627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_108
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 721
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bfa5fa8f4792bd0800000000000000
+      internalID: -2654461893915509998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_109
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 720
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbf9ae8c2007a6b0800000000000000
+      internalID: -5285255446323921924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_110
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 719
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1125e502034b7a0800000000000000
+      internalID: -6362407457988144659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_111
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 721
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b47a57dc72e8b680800000000000000
+      internalID: -8738986051095595851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_112
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 720
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb5567483abd66b0800000000000000
+      internalID: -5301376435466445891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_113
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 671
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c4a17d73477ad30800000000000000
+      internalID: 4442647340605131894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_114
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 671
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242a45fb80e43fcc0800000000000000
+      internalID: -3678510671154863550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_115
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 671
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119f9a5d01611fa60800000000000000
+      internalID: 7705964698967603473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_116
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 671
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee42a03445db83900800000000000000
+      internalID: 664489114636788974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_117
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 623
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69b9ed474c70a840800000000000000
+      internalID: 5233319412696201581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_118
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 623
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0959955d90c4be0800000000000000
+      internalID: -1491806564630818567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_119
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 623
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b997b500c0b6955c0800000000000000
+      internalID: -4226229076020725349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_120
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 623
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361a903aa08994550800000000000000
+      internalID: 6145610337976164707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_121
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 575
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2f212e3163fb10800000000000000
+      internalID: 2014060377837350490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_122
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 575
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9612c4e576e5f0f80800000000000000
+      internalID: -8138182203578506903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_123
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 575
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8551fc3f2aa4e9e50800000000000000
+      internalID: 6817968949621101912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_124
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 575
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae310f931a5fa05b0800000000000000
+      internalID: -5401234730266913814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_125
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 527
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f635a0861214f1b90800000000000000
+      internalID: -7269019661817457809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_126
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 527
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4348b58b47afecc30800000000000000
+      internalID: 4381714866694226996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_127
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 527
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53a671af63353680800000000000000
+      internalID: -8776051744318250147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_128
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 527
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d930a54a493e2f3f0800000000000000
+      internalID: -868381550577056867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_129
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 479
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fdd0585c1318ac0800000000000000
+      internalID: -3854745081641836697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_130
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 479
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c9698bd32130900800000000000000
+      internalID: 649382827570666645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_131
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 479
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb58a07f6feeef40800000000000000
+      internalID: 5759804235363933175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_132
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 479
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c56e05dda8bf8d0800000000000000
+      internalID: -2811500859213063130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_133
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 431
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f88b5b81d387290800000000000000
+      internalID: -7892491170629513329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_134
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 431
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25bebfc42f46f540800000000000000
+      internalID: 5041303852410647851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_135
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 432
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3959176b2ea3d00800000000000000
+      internalID: 953323544359834529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_136
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 431
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b0b433ec991baf0800000000000000
+      internalID: -382355382446912768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_137
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 431
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a28a57c073583ee0800000000000000
+      internalID: -1281182350140865888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_138
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 383
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a93ab473fd7bce0800000000000000
+      internalID: -1389396531435300217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_139
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 383
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9481e3b5d194a640800000000000000
+      internalID: 5090353825867465886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_140
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 384
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f8df0926fb74cb0800000000000000
+      internalID: -4879721241172406422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_141
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 383
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c9359cbc97fa5a0800000000000000
+      internalID: -6507849020364055403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_142
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 383
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ae4fb4d0e1cb340800000000000000
+      internalID: 4880809138620525060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_143
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41df04fa8004f2360800000000000000
+      internalID: 7147001539704454420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_144
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 335
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacab66ce5cc81010800000000000000
+      internalID: 1159901611475840174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_145
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 336
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea000c68a78fe060800000000000000
+      internalID: 6984950704511126250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_146
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 335
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40dc398f3b3dde40800000000000000
+      internalID: 5682763448882876495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_147
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 335
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480baf2eb1ee561e0800000000000000
+      internalID: -2205094638988382076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_148
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 287
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9706fc7e3a3d2b20800000000000000
+      internalID: 3111206957641762714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_149
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 287
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3811740fdad9a15a0800000000000000
+      internalID: -6549749337670872701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_150
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 289
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9417d6568414abf80800000000000000
+      internalID: -8090082001422552759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_151
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 287
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7279dee4f6170d4a0800000000000000
+      internalID: -6570627133454051545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_152
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 287
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6101dc32f18c320800000000000000
+      internalID: 2578345025294309107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_153
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 239
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103dbeb93479c70b0800000000000000
+      internalID: -5729538309287587071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_154
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 239
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1074c9504b96a71d0800000000000000
+      internalID: -3352250750714755327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_155
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d7094a3d382f090800000000000000
+      internalID: -8002188642861679275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_156
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 239
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154b3c7e3b8d20dc0800000000000000
+      internalID: -3674136078781795247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_157
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 239
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b034a2f27b11c8d0800000000000000
+      internalID: -2827948910500892490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_158
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 191
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edeb0102b5730970800000000000000
+      internalID: 8719942710901599715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_159
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 191
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecce2772a72658600800000000000000
+      internalID: 469890012917460174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_160
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 191
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5899ff23a158b92d0800000000000000
+      internalID: -3270874356783277691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_161
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 191
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fba8c73ddddf6d50800000000000000
+      internalID: 6732843910135589881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_162
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 191
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6ad8097e6e30eb0800000000000000
+      internalID: -4754702899336075527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_163
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 191
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72de2c25c8f4bb810800000000000000
+      internalID: 1782105541657685287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_164
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 143
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94557492d9ffb30e0800000000000000
+      internalID: -2288954935120276151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_165
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 143
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df678ac47a1caef0800000000000000
+      internalID: -95672403165220910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_166
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 143
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9df8f2c483825d80800000000000000
+      internalID: -8263397760041419366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_167
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 143
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b204f537f1bfe9370800000000000000
+      internalID: 8331372473180176427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_168
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 143
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ab1aaa432faa8b0800000000000000
+      internalID: -5140029716675053001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_169
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 143
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18446c9924dedae0800000000000000
+      internalID: -1522546348822083555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_170
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 95
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9852ce96db878a8d0800000000000000
+      internalID: -2834883210508491383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_171
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 95
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173596717661e4e00800000000000000
+      internalID: 1030785996744643441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_172
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 95
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc7bf6ae91a86d50800000000000000
+      internalID: 6730807345883610322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_173
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 95
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f63ed11f907ea10800000000000000
+      internalID: 1938529095799500701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_174
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 95
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a97c3b6a459709f0800000000000000
+      internalID: -502268686569277017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_175
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 95
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9286e19e3765fdbf0800000000000000
+      internalID: -297423994550851543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_176
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 47
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd964372e79242090800000000000000
+      internalID: -8060271811285980705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_177
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 47
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bbf571ba972c7a0800000000000000
+      internalID: -6358385948155200619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_178
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 47
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f139273a79ecc10800000000000000
+      internalID: 2075763206522085125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_179
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 47
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0566cfed2b585d0800000000000000
+      internalID: -3060843700941336412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_180
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 47
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049160665ed7b7810800000000000000
+      internalID: 1764142103258339648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_181
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 47
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9ad92576c234b20800000000000000
+      internalID: 3117384189349833195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_182
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20691c1e2c082d240800000000000000
+      internalID: 4815052526112052738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_183
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b277f6fdcd4c2f0800000000000000
+      internalID: -953394368889803995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_184
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d19d3b8c399dff0800000000000000
+      internalID: -10815033871622757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_185
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d19025ae502002d0800000000000000
+      internalID: -3314613734875295277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_186
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8aa1c4d331d1c60800000000000000
+      internalID: 7790404084411574434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 All Animations-Sheet_187
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f09008d022f53060800000000000000
+      internalID: 6932713424283537653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      16x16 All Animations-Sheet_0: 3629139122153507889
+      16x16 All Animations-Sheet_1: 8059816464598550976
+      16x16 All Animations-Sheet_10: 4685876222131313678
+      16x16 All Animations-Sheet_100: -1590706096038897438
+      16x16 All Animations-Sheet_101: -1744749753357716248
+      16x16 All Animations-Sheet_102: 6549003439764956694
+      16x16 All Animations-Sheet_103: -300739197090077887
+      16x16 All Animations-Sheet_104: -8185692887349229348
+      16x16 All Animations-Sheet_105: 3817050901156103426
+      16x16 All Animations-Sheet_106: -2298054143245132286
+      16x16 All Animations-Sheet_107: -4908517235698703627
+      16x16 All Animations-Sheet_108: -2654461893915509998
+      16x16 All Animations-Sheet_109: -5285255446323921924
+      16x16 All Animations-Sheet_11: 4478412164304930852
+      16x16 All Animations-Sheet_110: -6362407457988144659
+      16x16 All Animations-Sheet_111: -8738986051095595851
+      16x16 All Animations-Sheet_112: -5301376435466445891
+      16x16 All Animations-Sheet_113: 4442647340605131894
+      16x16 All Animations-Sheet_114: -3678510671154863550
+      16x16 All Animations-Sheet_115: 7705964698967603473
+      16x16 All Animations-Sheet_116: 664489114636788974
+      16x16 All Animations-Sheet_117: 5233319412696201581
+      16x16 All Animations-Sheet_118: -1491806564630818567
+      16x16 All Animations-Sheet_119: -4226229076020725349
+      16x16 All Animations-Sheet_12: 2419818284203195315
+      16x16 All Animations-Sheet_120: 6145610337976164707
+      16x16 All Animations-Sheet_121: 2014060377837350490
+      16x16 All Animations-Sheet_122: -8138182203578506903
+      16x16 All Animations-Sheet_123: 6817968949621101912
+      16x16 All Animations-Sheet_124: -5401234730266913814
+      16x16 All Animations-Sheet_125: -7269019661817457809
+      16x16 All Animations-Sheet_126: 4381714866694226996
+      16x16 All Animations-Sheet_127: -8776051744318250147
+      16x16 All Animations-Sheet_128: -868381550577056867
+      16x16 All Animations-Sheet_129: -3854745081641836697
+      16x16 All Animations-Sheet_13: -1900419700509799673
+      16x16 All Animations-Sheet_130: 649382827570666645
+      16x16 All Animations-Sheet_131: 5759804235363933175
+      16x16 All Animations-Sheet_132: -2811500859213063130
+      16x16 All Animations-Sheet_133: -7892491170629513329
+      16x16 All Animations-Sheet_134: 5041303852410647851
+      16x16 All Animations-Sheet_135: 953323544359834529
+      16x16 All Animations-Sheet_136: -382355382446912768
+      16x16 All Animations-Sheet_137: -1281182350140865888
+      16x16 All Animations-Sheet_138: -1389396531435300217
+      16x16 All Animations-Sheet_139: 5090353825867465886
+      16x16 All Animations-Sheet_14: -1255177031649795697
+      16x16 All Animations-Sheet_140: -4879721241172406422
+      16x16 All Animations-Sheet_141: -6507849020364055403
+      16x16 All Animations-Sheet_142: 4880809138620525060
+      16x16 All Animations-Sheet_143: 7147001539704454420
+      16x16 All Animations-Sheet_144: 1159901611475840174
+      16x16 All Animations-Sheet_145: 6984950704511126250
+      16x16 All Animations-Sheet_146: 5682763448882876495
+      16x16 All Animations-Sheet_147: -2205094638988382076
+      16x16 All Animations-Sheet_148: 3111206957641762714
+      16x16 All Animations-Sheet_149: -6549749337670872701
+      16x16 All Animations-Sheet_15: 1376590890033260474
+      16x16 All Animations-Sheet_150: -8090082001422552759
+      16x16 All Animations-Sheet_151: -6570627133454051545
+      16x16 All Animations-Sheet_152: 2578345025294309107
+      16x16 All Animations-Sheet_153: -5729538309287587071
+      16x16 All Animations-Sheet_154: -3352250750714755327
+      16x16 All Animations-Sheet_155: -8002188642861679275
+      16x16 All Animations-Sheet_156: -3674136078781795247
+      16x16 All Animations-Sheet_157: -2827948910500892490
+      16x16 All Animations-Sheet_158: 8719942710901599715
+      16x16 All Animations-Sheet_159: 469890012917460174
+      16x16 All Animations-Sheet_16: -8310417815864041659
+      16x16 All Animations-Sheet_160: -3270874356783277691
+      16x16 All Animations-Sheet_161: 6732843910135589881
+      16x16 All Animations-Sheet_162: -4754702899336075527
+      16x16 All Animations-Sheet_163: 1782105541657685287
+      16x16 All Animations-Sheet_164: -2288954935120276151
+      16x16 All Animations-Sheet_165: -95672403165220910
+      16x16 All Animations-Sheet_166: -8263397760041419366
+      16x16 All Animations-Sheet_167: 8331372473180176427
+      16x16 All Animations-Sheet_168: -5140029716675053001
+      16x16 All Animations-Sheet_169: -1522546348822083555
+      16x16 All Animations-Sheet_17: -962152062287470982
+      16x16 All Animations-Sheet_170: -2834883210508491383
+      16x16 All Animations-Sheet_171: 1030785996744643441
+      16x16 All Animations-Sheet_172: 6730807345883610322
+      16x16 All Animations-Sheet_173: 1938529095799500701
+      16x16 All Animations-Sheet_174: -502268686569277017
+      16x16 All Animations-Sheet_175: -297423994550851543
+      16x16 All Animations-Sheet_176: -8060271811285980705
+      16x16 All Animations-Sheet_177: -6358385948155200619
+      16x16 All Animations-Sheet_178: 2075763206522085125
+      16x16 All Animations-Sheet_179: -3060843700941336412
+      16x16 All Animations-Sheet_18: 6530412869267940549
+      16x16 All Animations-Sheet_180: 1764142103258339648
+      16x16 All Animations-Sheet_181: 3117384189349833195
+      16x16 All Animations-Sheet_182: 4815052526112052738
+      16x16 All Animations-Sheet_183: -953394368889803995
+      16x16 All Animations-Sheet_184: -10815033871622757
+      16x16 All Animations-Sheet_185: -3314613734875295277
+      16x16 All Animations-Sheet_186: 7790404084411574434
+      16x16 All Animations-Sheet_187: 6932713424283537653
+      16x16 All Animations-Sheet_19: 4720480626489972021
+      16x16 All Animations-Sheet_2: -3168272251382928697
+      16x16 All Animations-Sheet_20: -6468208960940725754
+      16x16 All Animations-Sheet_21: -8025509072574827375
+      16x16 All Animations-Sheet_22: -3998846043902401056
+      16x16 All Animations-Sheet_23: -5955238575308607813
+      16x16 All Animations-Sheet_24: 317893220422819805
+      16x16 All Animations-Sheet_25: -5804878984097409347
+      16x16 All Animations-Sheet_26: -2626428637774837197
+      16x16 All Animations-Sheet_27: 6447483817474836785
+      16x16 All Animations-Sheet_28: -5300683170267117078
+      16x16 All Animations-Sheet_29: 5559715641582320810
+      16x16 All Animations-Sheet_3: 1588099510122775681
+      16x16 All Animations-Sheet_30: -535009332331535520
+      16x16 All Animations-Sheet_31: 6657119537035575471
+      16x16 All Animations-Sheet_32: -5379992933823157498
+      16x16 All Animations-Sheet_33: -5012585316479915822
+      16x16 All Animations-Sheet_34: 2066159920571892101
+      16x16 All Animations-Sheet_35: -1856637272399550105
+      16x16 All Animations-Sheet_36: -8536062534507440253
+      16x16 All Animations-Sheet_37: -4805998183419131406
+      16x16 All Animations-Sheet_38: 2548234306251653153
+      16x16 All Animations-Sheet_39: -3212205753403108798
+      16x16 All Animations-Sheet_4: -2676778406866439440
+      16x16 All Animations-Sheet_40: -2655750079117244452
+      16x16 All Animations-Sheet_41: -8615522663533099648
+      16x16 All Animations-Sheet_42: -8154140046808683197
+      16x16 All Animations-Sheet_43: -6546795997191116780
+      16x16 All Animations-Sheet_44: -6733373202651418807
+      16x16 All Animations-Sheet_45: 8881381996587519095
+      16x16 All Animations-Sheet_46: -7390226691149582591
+      16x16 All Animations-Sheet_47: 363974286648118004
+      16x16 All Animations-Sheet_48: 7026789321282747607
+      16x16 All Animations-Sheet_49: 716330416117393302
+      16x16 All Animations-Sheet_5: 9062408597015634839
+      16x16 All Animations-Sheet_50: -5289939817003285338
+      16x16 All Animations-Sheet_51: -8732935983159885482
+      16x16 All Animations-Sheet_52: -5804255290143804820
+      16x16 All Animations-Sheet_53: -2023556687258952740
+      16x16 All Animations-Sheet_54: -3704247006256061117
+      16x16 All Animations-Sheet_55: -8056650686761599969
+      16x16 All Animations-Sheet_56: 2267420758596119146
+      16x16 All Animations-Sheet_57: 9175513132977211063
+      16x16 All Animations-Sheet_58: -7409345824264510022
+      16x16 All Animations-Sheet_59: -1378862588876929816
+      16x16 All Animations-Sheet_6: -5291966381971771757
+      16x16 All Animations-Sheet_60: -3738870350887208698
+      16x16 All Animations-Sheet_61: 536948406153482924
+      16x16 All Animations-Sheet_62: -3054303972670198568
+      16x16 All Animations-Sheet_63: 4238899693167124403
+      16x16 All Animations-Sheet_64: -5389604877462365408
+      16x16 All Animations-Sheet_65: 4972638132960613704
+      16x16 All Animations-Sheet_66: -5707681796936816910
+      16x16 All Animations-Sheet_67: 6461407441383858781
+      16x16 All Animations-Sheet_68: 1832552261984594551
+      16x16 All Animations-Sheet_69: 2241343832103758887
+      16x16 All Animations-Sheet_7: 2380232681504073371
+      16x16 All Animations-Sheet_70: -9061417002021719840
+      16x16 All Animations-Sheet_71: 1590292978155908471
+      16x16 All Animations-Sheet_72: 3827623205421966301
+      16x16 All Animations-Sheet_73: 7089174758469460115
+      16x16 All Animations-Sheet_74: -1107305897921473516
+      16x16 All Animations-Sheet_75: -9178086802840260900
+      16x16 All Animations-Sheet_76: 2628042710274539847
+      16x16 All Animations-Sheet_77: 6152472880004986969
+      16x16 All Animations-Sheet_78: -5053647907496554350
+      16x16 All Animations-Sheet_79: -43398726103654556
+      16x16 All Animations-Sheet_8: -5737614110928369765
+      16x16 All Animations-Sheet_80: 943265046107159576
+      16x16 All Animations-Sheet_81: 9212230641015392348
+      16x16 All Animations-Sheet_82: -7010338920120337321
+      16x16 All Animations-Sheet_83: 648179094221636248
+      16x16 All Animations-Sheet_84: -7023179032451850095
+      16x16 All Animations-Sheet_85: -5213639337079323423
+      16x16 All Animations-Sheet_86: 8835607744005247414
+      16x16 All Animations-Sheet_87: -3083772855905149760
+      16x16 All Animations-Sheet_88: -4097018531878997804
+      16x16 All Animations-Sheet_89: -3715701720185303873
+      16x16 All Animations-Sheet_9: -8536216208630058278
+      16x16 All Animations-Sheet_90: -8277142162205128037
+      16x16 All Animations-Sheet_91: 8775239485978757926
+      16x16 All Animations-Sheet_92: -6835400486119355840
+      16x16 All Animations-Sheet_93: -7089775877739041882
+      16x16 All Animations-Sheet_94: -3295068325775587376
+      16x16 All Animations-Sheet_95: 8527576446893729173
+      16x16 All Animations-Sheet_96: 6066063460962239500
+      16x16 All Animations-Sheet_97: -1783917994654090269
+      16x16 All Animations-Sheet_98: 6100100512554667547
+      16x16 All Animations-Sheet_99: -548627927402251530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

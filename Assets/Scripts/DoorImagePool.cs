@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -16,7 +17,7 @@ public static class DoorImagePool
     public static Sprite PickRandom(string category = null)
     {
         var sprites = Load(category);
-        return sprites.Length == 0 ? null : sprites[Random.Range(0, sprites.Length)];
+        return sprites.Length == 0 ? null : sprites[UnityEngine.Random.Range(0, sprites.Length)];
     }
 
     static Sprite[] Load(string category)
@@ -24,7 +25,9 @@ public static class DoorImagePool
         string path = string.IsNullOrEmpty(category) ? Root : Root + "/" + category;
         if (!cache.TryGetValue(path, out var sprites) || sprites.Length == 0)
         {
-            sprites = string.IsNullOrEmpty(category) ? LoadEveryCategory() : Resources.LoadAll<Sprite>(path);
+            sprites = string.IsNullOrEmpty(category)
+                ? LoadEveryCategory()
+                : SortByName(Resources.LoadAll<Sprite>(path));
             cache[path] = sprites;
         }
         return sprites;
@@ -35,7 +38,7 @@ public static class DoorImagePool
         TextAsset categoryManifest = Resources.Load<TextAsset>(Root + "/categories");
         if (categoryManifest == null)
         {
-            return Resources.LoadAll<Sprite>(Root);
+            return SortByName(Resources.LoadAll<Sprite>(Root));
         }
 
         var sprites = new List<Sprite>();
@@ -45,10 +48,16 @@ public static class DoorImagePool
             string folder = category.Trim();
             if (folder.Length > 0)
             {
-                sprites.AddRange(Resources.LoadAll<Sprite>(Root + "/" + folder));
+                sprites.AddRange(SortByName(Resources.LoadAll<Sprite>(Root + "/" + folder)));
             }
         }
 
         return sprites.ToArray();
+    }
+
+    static Sprite[] SortByName(Sprite[] sprites)
+    {
+        Array.Sort(sprites, (left, right) => string.CompareOrdinal(left.name, right.name));
+        return sprites;
     }
 }

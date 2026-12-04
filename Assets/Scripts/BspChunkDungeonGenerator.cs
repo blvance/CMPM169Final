@@ -21,6 +21,9 @@ public class BspChunkDungeonGenerator : MonoBehaviour
     [SerializeField] private TileBase verticalDoorTile = null;
     [SerializeField] private DoorPreviewPanel doorPreviewPanel = null;
     [SerializeField] private string doorImageCategory = "";
+    [Tooltip("Additional blocker layers. The dungeon Tilemap's own layer is always checked.")]
+    [SerializeField] private LayerMask wallClickBlockerLayers;
+    [SerializeField, Min(0.5f)] private float doorInteractionRadius = 3f;
     // Corrects the orientation of the door artwork without rotating the wall or floor tiles.
     [SerializeField] private float doorRotationDegrees = 180f;
     // Minimum spacing applies across the whole map; maximumDoorGap applies along a selected straight wall run.
@@ -37,6 +40,8 @@ public class BspChunkDungeonGenerator : MonoBehaviour
     [SerializeField, Min(24)] private int chunkWidth = 40;
     [SerializeField, Min(24)] private int chunkHeight = 32;
     [SerializeField, Min(2)] private int borderRingWidth = 3;
+    [Tooltip("Number of separate room-network connections to carve into each chunk's outer ring.")]
+    [SerializeField, Min(1)] private int ringConnectionsPerChunk = 2;
     [SerializeField, Min(2)] private int wallThickness = 2;
     [SerializeField, Min(2)] private int corridorWidth = 3;
     [SerializeField, Range(1, 4)] private int bspDepth = 2;
@@ -118,8 +123,31 @@ public class BspChunkDungeonGenerator : MonoBehaviour
             return;
         }
 
+        if (player == null)
+        {
+            Debug.LogError("Assign the Player Transform to enable door interaction range checks.", this);
+            return;
+        }
+
+        Vector2 doorPosition = dungeonTilemap.GetCellCenterWorld(cell);
+        Vector2 playerPosition = player.position;
+        if ((playerPosition - doorPosition).sqrMagnitude > doorInteractionRadius * doorInteractionRadius
+            || DoorClickBlocker.IsBlocked(worldPosition, wallClickBlockerLayers)
+            || DoorClickBlocker.IsBlockedBetween(
+                playerPosition,
+                doorPosition,
+                wallClickBlockerLayers,
+                dungeonTilemap.gameObject.layer,
+                player.gameObject,
+                null))
+        {
+            return;
+        }
+
         doorPreviewPanel = DoorPreviewPanel.GetOrCreate();
-        Sprite image = DoorImagePool.PickRandom(doorImageCategory);
+        string doorId = "seed_" + worldSeed + "_x" + cell.x + "_y" + cell.y;
+        int doorSeed = DoorPoemWriter.SeedFor(doorId);
+        Sprite image = DoorImagePool.Pick(doorSeed, doorImageCategory);
         if (image == null)
         {
             Debug.LogWarning(
@@ -127,7 +155,13 @@ public class BspChunkDungeonGenerator : MonoBehaviour
                 this);
         }
 
-        doorPreviewPanel.Show(image, "Beyond the door", "A glimpse of the space on the other side.");
+        doorPreviewPanel.ShowForDoor(
+            image,
+            "Door - " + doorId + " (seed " + doorSeed + ")",
+            DoorPoemWriter.Write(doorId),
+            player,
+            doorPosition,
+            doorInteractionRadius);
     }
 
     // High-level pipeline: validate settings, build each chunk, connect borders, draw tiles, then add doors.
@@ -182,6 +216,7 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         int innerHeight = chunkHeight - 2 * innerMargin;
         if (chunksX < 1 || chunksY < 1 || chunkWidth < 24 || chunkHeight < 24
             || wallThickness < 2 || borderRingWidth < 3 || corridorWidth < 2
+            || ringConnectionsPerChunk < 1
             || innerWidth < minimumLeafSize
             || innerHeight < minimumLeafSize
             || minimumLeafSize < minimumLeafForRoom)
@@ -232,12 +267,14 @@ public class BspChunkDungeonGenerator : MonoBehaviour
             innerMargin,
             chunkWidth - 2 * innerMargin,
             chunkHeight - 2 * innerMargin);
+        List<Vector2Int> roomCenters = new List<Vector2Int>();
 
         if (chunkX == 0 && chunkY == 0)
         {
             // Reserve the left side of the first chunk for a fixed room; BSP fills the area beside it.
             Vector2Int spawnRoomCenter = CarveSpawnRoom(innerArea, originX, originY);
             playerSpawnCell = new Vector2Int(originX + spawnRoomCenter.x, originY + spawnRoomCenter.y);
+            roomCenters.Add(spawnRoomCenter);
 
             int bspStartX = innerArea.xMin + wallThickness + spawnRoomWidth + roomPadding;
             RectInt bspArea = new RectInt(
@@ -251,12 +288,12 @@ public class BspChunkDungeonGenerator : MonoBehaviour
                 bspDepth,
                 originX,
                 originY,
-                random);
+                random,
+                roomCenters);
 
-            // Connect the fixed room to both the regular BSP rooms and this chunk's ring hallway.
+            // Connect the fixed room to the BSP network before adding its extra ring exits.
             CarvePassage(spawnRoomCenter, representativeRoom, originX, originY, random);
-            Vector2Int ringPoint = FindNearestRingPoint(spawnRoomCenter);
-            CarvePassage(spawnRoomCenter, ringPoint, originX, originY, random);
+            ConnectRoomsToRing(roomCenters, spawnRoomCenter, originX, originY, random);
         }
         else
         {
@@ -265,11 +302,11 @@ public class BspChunkDungeonGenerator : MonoBehaviour
                 bspDepth,
                 originX,
                 originY,
-                random);
+                random,
+                roomCenters);
 
-            // A guaranteed link from this chunk's room network to the ring makes its portals reachable.
-            Vector2Int ringPoint = FindNearestRingPoint(representativeRoom);
-            CarvePassage(representativeRoom, ringPoint, originX, originY, random);
+            // Multiple exits let players reach the ring without retracing one corridor.
+            ConnectRoomsToRing(roomCenters, representativeRoom, originX, originY, random);
         }
     }
 
@@ -358,7 +395,8 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         int depth,
         int originX,
         int originY,
-        System.Random random)
+        System.Random random,
+        List<Vector2Int> roomCenters)
     {
         // A split is allowed only when both resulting leaves can meet minimumLeafSize.
         bool canSplitVertically = area.width >= minimumLeafSize * 2;
@@ -367,7 +405,9 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         // A leaf becomes a room. Otherwise split it and connect the two resulting rooms.
         if (depth == 0 || (!canSplitVertically && !canSplitHorizontally))
         {
-            return CarveRoom(area, originX, originY, random);
+            Vector2Int roomCenter = CarveRoom(area, originX, originY, random);
+            roomCenters.Add(roomCenter);
+            return roomCenter;
         }
 
         // Prefer splitting along the longer dimension, but occasionally use the other axis for variety.
@@ -397,8 +437,8 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         }
 
         // Recurse until the leaves become rooms; then connect these sibling subtrees.
-        Vector2Int firstRoom = BuildBsp(firstArea, depth - 1, originX, originY, random);
-        Vector2Int secondRoom = BuildBsp(secondArea, depth - 1, originX, originY, random);
+        Vector2Int firstRoom = BuildBsp(firstArea, depth - 1, originX, originY, random, roomCenters);
+        Vector2Int secondRoom = BuildBsp(secondArea, depth - 1, originX, originY, random, roomCenters);
         CarvePassage(firstRoom, secondRoom, originX, originY, random);
         return firstRoom;
     }
@@ -488,19 +528,126 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         }
     }
 
+    private void ConnectRoomsToRing(
+        List<Vector2Int> roomCenters,
+        Vector2Int anchor,
+        int originX,
+        int originY,
+        System.Random random)
+    {
+        int connectionCount = Mathf.Min(ringConnectionsPerChunk, roomCenters.Count);
+        if (connectionCount == 0)
+        {
+            return;
+        }
+
+        List<Vector2Int> connectedRooms = new List<Vector2Int> { anchor };
+        List<Vector2Int> usedRingPoints = new List<Vector2Int>();
+        Vector2Int firstRingPoint = FindNearestRingPoint(anchor);
+        CarvePassage(anchor, firstRingPoint, originX, originY, random);
+        usedRingPoints.Add(firstRingPoint);
+
+        for (int i = 1; i < connectionCount; i++)
+        {
+            Vector2Int room = FindMostDistantUnconnectedRoom(roomCenters, connectedRooms);
+            Vector2Int ringPoint;
+            if (!TryFindDistinctRingPoint(room, usedRingPoints, out ringPoint))
+            {
+                Debug.LogWarning("Could not find another distinct outer-ring exit for this chunk.", this);
+                break;
+            }
+
+            CarvePassage(room, ringPoint, originX, originY, random);
+            connectedRooms.Add(room);
+            usedRingPoints.Add(ringPoint);
+        }
+    }
+
+    private Vector2Int FindMostDistantUnconnectedRoom(
+        List<Vector2Int> roomCenters,
+        List<Vector2Int> connectedRooms)
+    {
+        Vector2Int bestRoom = roomCenters[0];
+        int bestDistance = -1;
+        for (int i = 0; i < roomCenters.Count; i++)
+        {
+            Vector2Int candidate = roomCenters[i];
+            bool alreadyConnected = false;
+            int minimumDistance = int.MaxValue;
+            for (int j = 0; j < connectedRooms.Count; j++)
+            {
+                int distance = (candidate - connectedRooms[j]).sqrMagnitude;
+                if (distance == 0)
+                {
+                    alreadyConnected = true;
+                    break;
+                }
+
+                minimumDistance = Mathf.Min(minimumDistance, distance);
+            }
+
+            if (!alreadyConnected && minimumDistance > bestDistance)
+            {
+                bestRoom = candidate;
+                bestDistance = minimumDistance;
+            }
+        }
+
+        return bestRoom;
+    }
+
+    private bool TryFindDistinctRingPoint(
+        Vector2Int point,
+        List<Vector2Int> usedRingPoints,
+        out Vector2Int ringPoint)
+    {
+        ringPoint = Vector2Int.zero;
+        Vector2Int[] candidates = GetRingPoints(point);
+        int minimumSeparation = Mathf.Max(1, corridorWidth);
+        for (int separationPass = 0; separationPass < 2; separationPass++)
+        {
+            int bestDistance = int.MaxValue;
+            bool found = false;
+            for (int i = 0; i < candidates.Length; i++)
+            {
+                int distance = (point - candidates[i]).sqrMagnitude;
+                bool used = false;
+                bool farEnough = true;
+                for (int j = 0; j < usedRingPoints.Count; j++)
+                {
+                    int separation = (candidates[i] - usedRingPoints[j]).sqrMagnitude;
+                    if (separation == 0)
+                    {
+                        used = true;
+                        break;
+                    }
+
+                    if (separation < minimumSeparation * minimumSeparation)
+                    {
+                        farEnough = false;
+                    }
+                }
+
+                if (!used && (separationPass == 1 || farEnough) && distance < bestDistance)
+                {
+                    ringPoint = candidates[i];
+                    bestDistance = distance;
+                    found = true;
+                }
+            }
+
+            if (found)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     private Vector2Int FindNearestRingPoint(Vector2Int point)
     {
-        // Check a point on each side of the ring and return the closest one to the representative room.
-        // The following L-shaped passage joins that room network to the ring.
-        int ringOffset = wallThickness + (borderRingWidth - 1) / 2;
-        Vector2Int[] ringPoints =
-        {
-            new Vector2Int(ringOffset, Mathf.Clamp(point.y, wallThickness, chunkHeight - wallThickness - 1)),
-            new Vector2Int(chunkWidth - ringOffset - 1, Mathf.Clamp(point.y, wallThickness, chunkHeight - wallThickness - 1)),
-            new Vector2Int(Mathf.Clamp(point.x, wallThickness, chunkWidth - wallThickness - 1), ringOffset),
-            new Vector2Int(Mathf.Clamp(point.x, wallThickness, chunkWidth - wallThickness - 1), chunkHeight - ringOffset - 1)
-        };
-
+        Vector2Int[] ringPoints = GetRingPoints(point);
         Vector2Int nearest = ringPoints[0];
         int nearestDistance = (point - nearest).sqrMagnitude;
         for (int i = 1; i < ringPoints.Length; i++)
@@ -514,6 +661,18 @@ public class BspChunkDungeonGenerator : MonoBehaviour
         }
 
         return nearest;
+    }
+
+    private Vector2Int[] GetRingPoints(Vector2Int point)
+    {
+        int ringOffset = wallThickness + (borderRingWidth - 1) / 2;
+        return new[]
+        {
+            new Vector2Int(ringOffset, Mathf.Clamp(point.y, wallThickness, chunkHeight - wallThickness - 1)),
+            new Vector2Int(chunkWidth - ringOffset - 1, Mathf.Clamp(point.y, wallThickness, chunkHeight - wallThickness - 1)),
+            new Vector2Int(Mathf.Clamp(point.x, wallThickness, chunkWidth - wallThickness - 1), ringOffset),
+            new Vector2Int(Mathf.Clamp(point.x, wallThickness, chunkWidth - wallThickness - 1), chunkHeight - ringOffset - 1)
+        };
     }
 
     private void CarveSharedPortals()

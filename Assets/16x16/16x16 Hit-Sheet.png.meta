@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 11e090a05a696f247890984c55f3e3c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7926641947055313899
+    second: 16x16 Hit-Sheet_0
+  - first:
+      213: 3035696928774777983
+    second: 16x16 Hit-Sheet_1
+  - first:
+      213: -9201827520612578243
+    second: 16x16 Hit-Sheet_2
+  - first:
+      213: -6622917815085396980
+    second: 16x16 Hit-Sheet_3
+  - first:
+      213: -8958865693489679702
+    second: 16x16 Hit-Sheet_4
+  - first:
+      213: -6489135206622853001
+    second: 16x16 Hit-Sheet_5
+  - first:
+      213: 3291453521154467322
+    second: 16x16 Hit-Sheet_6
+  - first:
+      213: 5449582597968292234
+    second: 16x16 Hit-Sheet_7
+  - first:
+      213: -3645140082312756416
+    second: 16x16 Hit-Sheet_8
+  - first:
+      213: 5722121289508803423
+    second: 16x16 Hit-Sheet_9
+  - first:
+      213: -8610102985338545944
+    second: 16x16 Hit-Sheet_10
+  - first:
+      213: -1004885233733716621
+    second: 16x16 Hit-Sheet_11
+  - first:
+      213: -8064319567594285950
+    second: 16x16 Hit-Sheet_12
+  - first:
+      213: 3042469190915366083
+    second: 16x16 Hit-Sheet_13
+  - first:
+      213: -2638692245760316689
+    second: 16x16 Hit-Sheet_14
+  - first:
+      213: -4386232551812973777
+    second: 16x16 Hit-Sheet_15
+  - first:
+      213: -8265459823429416139
+    second: 16x16 Hit-Sheet_16
+  - first:
+      213: -4494907313981806082
+    second: 16x16 Hit-Sheet_17
+  - first:
+      213: 560314153228117390
+    second: 16x16 Hit-Sheet_18
+  - first:
+      213: -2599787804255031775
+    second: 16x16 Hit-Sheet_19
+  - first:
+      213: 2657587494524064187
+    second: 16x16 Hit-Sheet_20
+  - first:
+      213: 7499692989222385381
+    second: 16x16 Hit-Sheet_21
+  - first:
+      213: -5206451967090016337
+    second: 16x16 Hit-Sheet_22
+  - first:
+      213: 1383219250156042569
+    second: 16x16 Hit-Sheet_23
+  - first:
+      213: 5420593635445311812
+    second: 16x16 Hit-Sheet_24
+  - first:
+      213: -1049915336461894576
+    second: 16x16 Hit-Sheet_25
+  - first:
+      213: -490916198706579798
+    second: 16x16 Hit-Sheet_26
+  - first:
+      213: -8799483463177017143
+    second: 16x16 Hit-Sheet_27
+  - first:
+      213: -3460537408415788207
+    second: 16x16 Hit-Sheet_28
+  - first:
+      213: 8363176535606820926
+    second: 16x16 Hit-Sheet_29
+  - first:
+      213: 2234454413705798889
+    second: 16x16 Hit-Sheet_30
+  - first:
+      213: -979017159773930827
+    second: 16x16 Hit-Sheet_31
+  - first:
+      213: 1581531245277868268
+    second: 16x16 Hit-Sheet_32
+  - first:
+      213: 8098884102890578293
+    second: 16x16 Hit-Sheet_33
+  - first:
+      213: -3219400604912479626
+    second: 16x16 Hit-Sheet_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 191
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be351fb8ad6110e60800000000000000
+      internalID: 7926641947055313899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 192
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c6d5dd546f02a20800000000000000
+      internalID: 3035696928774777983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 192
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c49759f9a8c4080800000000000000
+      internalID: -9201827520612578243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c8a3f365ba614a0800000000000000
+      internalID: -6622917815085396980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 192
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa23d1d2e17bba380800000000000000
+      internalID: -8958865693489679702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 192
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77883c519e5f1f5a0800000000000000
+      internalID: -6489135206622853001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 192
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5ee13e9879dad20800000000000000
+      internalID: 3291453521154467322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 143
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89ec0eef7ec0ab40800000000000000
+      internalID: 5449582597968292234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 144
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043c53d686cd96dc0800000000000000
+      internalID: -3645140082312756416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 144
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f535fd6eefe096f40800000000000000
+      internalID: 5722121289508803423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 144
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e89d5ff3f4c28880800000000000000
+      internalID: -8610102985338545944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 145
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375344b343eed02f0800000000000000
+      internalID: -1004885233733716621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 144
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2849f427418c51090800000000000000
+      internalID: -8064319567594285950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 144
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc94940c95093a20800000000000000
+      internalID: 3042469190915366083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 95
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feae0e3026b716bd0800000000000000
+      internalID: -2638692245760316689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bbeeebbb8f023c0800000000000000
+      internalID: -4386232551812973777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b0a3735103b4d80800000000000000
+      internalID: -8265459823429416139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 96
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef92fcbec91ee91c0800000000000000
+      internalID: -4494907313981806082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 95
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8529c1f0c2a6c700800000000000000
+      internalID: 560314153228117390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e6cfb24c2bbebd0800000000000000
+      internalID: -2599787804255031775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 96
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb190aaeeb5a1e420800000000000000
+      internalID: 2657587494524064187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 47
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e67613e903441860800000000000000
+      internalID: 7499692989222385381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf37795587feb7b0800000000000000
+      internalID: -5206451967090016337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9497804549e223310800000000000000
+      internalID: 1383219250156042569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 48
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44906702131d93b40800000000000000
+      internalID: 5420593635445311812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 49
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c34fd6093fd61f0800000000000000
+      internalID: -1049915336461894576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 48
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6fb99715aef29f0800000000000000
+      internalID: -490916198706579798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 48
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8e8627964f1e580800000000000000
+      internalID: -8799483463177017143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1531d6fcf83b9ffc0800000000000000
+      internalID: -3460537408415788207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e300ab6cfb8ff0470800000000000000
+      internalID: 8363176535606820926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4ecbb5370620f10800000000000000
+      internalID: 2234454413705798889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bab9aa8415d962f0800000000000000
+      internalID: -979017159773930827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0f7fbc94ab2f510800000000000000
+      internalID: 1581531245277868268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571e9dd8e24056070800000000000000
+      internalID: 8098884102890578293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16x16 Hit-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 0
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672938af4346253d0800000000000000
+      internalID: -3219400604912479626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      16x16 Hit-Sheet_0: 7926641947055313899
+      16x16 Hit-Sheet_1: 3035696928774777983
+      16x16 Hit-Sheet_10: -8610102985338545944
+      16x16 Hit-Sheet_11: -1004885233733716621
+      16x16 Hit-Sheet_12: -8064319567594285950
+      16x16 Hit-Sheet_13: 3042469190915366083
+      16x16 Hit-Sheet_14: -2638692245760316689
+      16x16 Hit-Sheet_15: -4386232551812973777
+      16x16 Hit-Sheet_16: -8265459823429416139
+      16x16 Hit-Sheet_17: -4494907313981806082
+      16x16 Hit-Sheet_18: 560314153228117390
+      16x16 Hit-Sheet_19: -2599787804255031775
+      16x16 Hit-Sheet_2: -9201827520612578243
+      16x16 Hit-Sheet_20: 2657587494524064187
+      16x16 Hit-Sheet_21: 7499692989222385381
+      16x16 Hit-Sheet_22: -5206451967090016337
+      16x16 Hit-Sheet_23: 1383219250156042569
+      16x16 Hit-Sheet_24: 5420593635445311812
+      16x16 Hit-Sheet_25: -1049915336461894576
+      16x16 Hit-Sheet_26: -490916198706579798
+      16x16 Hit-Sheet_27: -8799483463177017143
+      16x16 Hit-Sheet_28: -3460537408415788207
+      16x16 Hit-Sheet_29: 8363176535606820926
+      16x16 Hit-Sheet_3: -6622917815085396980
+      16x16 Hit-Sheet_30: 2234454413705798889
+      16x16 Hit-Sheet_31: -979017159773930827
+      16x16 Hit-Sheet_32: 1581531245277868268
+      16x16 Hit-Sheet_33: 8098884102890578293
+      16x16 Hit-Sheet_34: -3219400604912479626
+      16x16 Hit-Sheet_4: -8958865693489679702
+      16x16 Hit-Sheet_5: -6489135206622853001
+      16x16 Hit-Sheet_6: 3291453521154467322
+      16x16 Hit-Sheet_7: 5449582597968292234
+      16x16 Hit-Sheet_8: -3645140082312756416
+      16x16 Hit-Sheet_9: 5722121289508803423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

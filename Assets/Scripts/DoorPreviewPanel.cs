@@ -13,6 +13,11 @@ public class DoorPreviewPanel : MonoBehaviour
     [SerializeField] private Text titleText = null;
     [SerializeField] private Text descriptionText = null;
 
+    private Transform autoCloseTarget;
+    private Vector2 autoCloseDoorPosition;
+    private float autoCloseDistance;
+    private bool closeWhenOutOfRange;
+
     private void Awake()
     {
         runtimeInstance = this;
@@ -29,6 +34,17 @@ public class DoorPreviewPanel : MonoBehaviour
 
     private void Update()
     {
+        if (IsOpen && closeWhenOutOfRange)
+        {
+            if (autoCloseTarget == null
+                || ((Vector2)autoCloseTarget.position - autoCloseDoorPosition).sqrMagnitude
+                    > autoCloseDistance * autoCloseDistance)
+            {
+                Close();
+                return;
+            }
+        }
+
         Keyboard keyboard = Keyboard.current;
         if (IsOpen && keyboard != null && keyboard.escapeKey.wasPressedThisFrame)
         {
@@ -58,6 +74,8 @@ public class DoorPreviewPanel : MonoBehaviour
 
     public void Show(Sprite image, string title, string description)
     {
+        closeWhenOutOfRange = false;
+        autoCloseTarget = null;
         ResolvePanelRoot();
         if (panelRoot == null || titleText == null || descriptionText == null)
         {
@@ -77,8 +95,30 @@ public class DoorPreviewPanel : MonoBehaviour
         panelRoot.SetActive(true);
     }
 
+    public void ShowForDoor(
+        Sprite image,
+        string title,
+        string description,
+        Transform rangeTarget,
+        Vector2 doorPosition,
+        float interactionRadius)
+    {
+        Show(image, title, description);
+        if (!IsOpen)
+        {
+            return;
+        }
+
+        autoCloseTarget = rangeTarget;
+        autoCloseDoorPosition = doorPosition;
+        autoCloseDistance = interactionRadius;
+        closeWhenOutOfRange = true;
+    }
+
     public void Close()
     {
+        closeWhenOutOfRange = false;
+        autoCloseTarget = null;
         ResolvePanelRoot();
         if (panelRoot != null)
         {
@@ -122,13 +162,13 @@ public class DoorPreviewPanel : MonoBehaviour
         Image background = panelRoot.AddComponent<Image>();
         background.color = new Color(0.08f, 0.07f, 0.06f, 0.96f);
 
-        RectTransform imageRect = CreateRect("Preview Image", panelRect, new Vector2(720f, 440f), new Vector2(0f, 15f));
+        RectTransform imageRect = CreateRect("Preview Image", panelRect, new Vector2(720f, 360f), new Vector2(0f, 20f));
         previewImage = imageRect.gameObject.AddComponent<Image>();
         previewImage.preserveAspect = true;
         previewImage.raycastTarget = false;
 
         titleText = CreateText(panelRect, "Title", new Vector2(0f, 280f), new Vector2(680f, 50f), 32, TextAnchor.MiddleCenter);
-        descriptionText = CreateText(panelRect, "Description", new Vector2(0f, -260f), new Vector2(720f, 70f), 20, TextAnchor.MiddleCenter);
+        descriptionText = CreateText(panelRect, "Description", new Vector2(0f, -238f), new Vector2(720f, 150f), 18, TextAnchor.MiddleCenter);
 
         RectTransform closeRect = CreateRect("Close Button", panelRect, new Vector2(48f, 48f), new Vector2(355f, 280f));
         Image closeImage = closeRect.gameObject.AddComponent<Image>();
